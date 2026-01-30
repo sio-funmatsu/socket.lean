@@ -5,7 +5,7 @@
    "type": "git",
    "subDir": null,
    "scope": "",
-   "rev": "bbb9416016c4c337245caeaf6de7c80e56e613dd",
+   "rev": "be37dab91e3b0d62c64d180fa29ed3d3c4d8bf8b",
    "name": "alloy",
    "manifestFile": "lake-manifest.json",
    "inputRev": "master",
